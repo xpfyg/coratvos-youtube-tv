@@ -1,0 +1,83 @@
+{
+  "schema": "coraos.app.v1",
+  "id": "youtube-tv",
+  "name": "YouTube TV",
+  "description": "官方十尺电视界面，遥控器焦点直接操控。",
+  "category": "流媒体",
+  "version": "1.0.0",
+  "author": "xpfyg",
+  "license": "GPL-3.0-or-later",
+  "tint": "#FF0033",
+  "runtime": "web-channel",
+  "icon": "assets/bg.svg",
+  "iconLayers": [
+    {
+      "src": "assets/bg.svg",
+      "depth": 0
+    },
+    {
+      "src": "assets/mid.svg",
+      "depth": 0.5
+    },
+    {
+      "src": "assets/front.svg",
+      "depth": 1
+    }
+  ],
+  "channel": {
+    "url": "https://www.youtube.com/tv",
+    "userAgent": "smart-tv",
+    "sceneHint": "youtube.tv",
+    "backBehavior": "history",
+    "adapterJs": "adapter/adapter.js",
+    "accentHex": "#FF0033",
+    "secondaryHex": "#99001F",
+    "symbolName": "play.rectangle.fill"
+  },
+  "i18n": {
+    "zh-CN": {
+      "name": "YouTube TV",
+      "description": "官方十尺大屏界面 · 纯遥控器焦点操控。",
+      "category": "流媒体"
+    },
+    "zh-TW": {
+      "name": "YouTube TV",
+      "description": "官方十呎大螢幕介面 · 純遙控器焦點操控。",
+      "category": "串流媒體"
+    },
+    "en": {
+      "name": "YouTube TV",
+      "description": "Official 10-foot leanback interface driven by D-pad navigation.",
+      "category": "Streaming"
+    },
+    "ja": {
+      "name": "YouTube TV",
+      "description": "公式10フィート UI · リモコン十字キー操作に完全対応。",
+      "category": "動画配信"
+    }
+  },
+  "ai": {
+    "summary": "YouTube TV 官方大屏界面，支持方向键/确认键导航和视频播控。",
+    "tools": [
+      {
+        "name": "get_page_state",
+        "description": "读取当前 YouTube TV 标题、播放器与焦点状态"
+      },
+      {
+        "name": "video_control",
+        "description": "控制播放器的播放/暂停、快进/快退或倍速",
+        "parameters": {
+          "action": {
+            "type": "string",
+            "description": "togglePlay | seekDelta | setRate",
+            "required": true
+          },
+          "value": {
+            "type": "number",
+            "description": "快进秒数或倍速值"
+          }
+        }
+      }
+    ]
+  }
+}
