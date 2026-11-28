@@ -29,7 +29,7 @@
   setInterval(() => {
     const v = Core.findPrimaryVideo();
     Core.postToNative("telemetry", {
-      scene: "youtube.tv",
+      scene: "web.tv",
       telemetry: {
         title: document.title || "YouTube TV",
         duration: v?.duration || 0,

@@ -1,10 +1,10 @@
 {
-  "schema": "coraos.app.v1",
+  "schema": "coraos.app.v2",
   "id": "youtube-tv",
   "name": "YouTube TV",
   "description": "官方十尺电视界面，遥控器焦点直接操控。",
   "category": "流媒体",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "xpfyg",
   "license": "GPL-3.0-or-later",
   "tint": "#FF0033",
@@ -27,7 +27,7 @@
   "channel": {
     "url": "https://www.youtube.com/tv",
     "userAgent": "smart-tv",
-    "sceneHint": "youtube.tv",
+    "sceneHint": "web.tv",
     "backBehavior": "history",
     "adapterJs": "adapter/adapter.js",
     "accentHex": "#FF0033",
